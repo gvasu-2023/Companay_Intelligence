@@ -57,13 +57,121 @@
   --animate-glow: glow 2s ease-in-out infinite;
 
   @keyframes glow {
-    0%, 100% { box-shadow: 0 0 6px hsl(var(--super-dream) / 0.5); }
-    50% { box-shadow: 0 0 18px hsl(var(--super-dream) / 0.9); }
+
+    0%,
+    100% {
+      box-shadow: 0 0 6px hsl(var(--super-dream) / 0.5);
+    }
+
+    50% {
+      box-shadow: 0 0 18px hsl(var(--super-dream) / 0.9);
+    }
   }
 }
 
 :root {
   --radius: 0.75rem;
+
+  /* Dark-first premium theme values (Default) */
+  --background: 220 13% 7%;
+  /* #0f1115 - Deep premium charcoal background */
+  --foreground: 210 20% 98%;
+  /* #f8fafc - Bright contrast white text */
+  --card: 220 13% 10%;
+  /* #14171c - Slightly lighter elevated card */
+  --card-foreground: 210 20% 98%;
+  --popover: 220 13% 9%;
+  /* #12151a - Elevated popover context */
+  --popover-foreground: 210 20% 98%;
+
+  --primary: 210 40% 98%;
+  /* Strong highlight primary actions */
+  --primary-foreground: 220 13% 7%;
+
+  --secondary: 220 9% 14%;
+  /* #1e222b - Secondary buttons / fields */
+  --secondary-foreground: 210 20% 98%;
+
+  --muted: 220 9% 13%;
+  /* #1b1e24 - Subtle background shapes */
+  --muted-foreground: 215 15% 65%;
+  /* Soft grey for comments & subtitles */
+
+  --accent: 220 13% 14%;
+  /* Hover background highlight */
+  --accent-foreground: 210 20% 98%;
+
+  --destructive: 0 84% 60%;
+  /* Crimson alert red */
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 220 13% 14%;
+  /* #1e222b - Ultra-refined border line */
+  --input: 220 13% 12%;
+  /* Input field background */
+  --ring: 215 20% 65%;
+
+  --navy: 220 13% 10%;
+  --navy-light: 220 13% 14%;
+
+  /* Vibrant, theme-vetted dark accents for tiers and types */
+  --super-dream: 270 95% 75%;
+  /* Royal violet */
+  --dream: 210 100% 65%;
+  /* Electric blue */
+  --standard: 150 90% 60%;
+  /* Mint green */
+  --regular: 35 100% 60%;
+  /* Radiant orange */
+  --expert: 0 90% 65%;
+  --advanced: 21 95% 60%;
+  --pro: 210 100% 65%;
+  --beginner: 150 90% 60%;
+
+  /* Sidebar specific variables */
+  --sidebar-background: 220 13% 9%;
+  --sidebar-foreground: 215 15% 75%;
+  --sidebar-primary: 210 100% 65%;
+  --sidebar-primary-foreground: 210 40% 98%;
+  --sidebar-accent: 220 13% 14%;
+  --sidebar-accent-foreground: 210 20% 98%;
+  --sidebar-border: 220 13% 13%;
+  --sidebar-ring: 210 100% 65%;
+}
+
+.dark {
+  /* Dark class references exact default values to ensure dark-first fallback */
+  --background: 220 13% 7%;
+  --foreground: 210 20% 98%;
+  --card: 220 13% 10%;
+  --card-foreground: 210 20% 98%;
+  --popover: 220 13% 9%;
+  --popover-foreground: 210 20% 98%;
+  --primary: 210 40% 98%;
+  --primary-foreground: 220 13% 7%;
+  --secondary: 220 9% 14%;
+  --secondary-foreground: 210 20% 98%;
+  --muted: 220 9% 13%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 220 13% 14%;
+  --accent-foreground: 210 20% 98%;
+  --destructive: 0 63% 35%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 220 13% 14%;
+  --input: 220 13% 12%;
+  --ring: 212 27% 84%;
+  --sidebar-background: 220 13% 9%;
+  --sidebar-foreground: 210 40% 98%;
+  --sidebar-primary: 210 100% 65%;
+  --sidebar-primary-foreground: 210 40% 98%;
+  --sidebar-accent: 220 13% 14%;
+  --sidebar-accent-foreground: 210 20% 98%;
+  --sidebar-border: 220 13% 13%;
+  --sidebar-ring: 210 100% 65%;
+}
+
+.light {
+  /* High contrast, clean light-mode fallback theme */
   --background: 210 20% 98%;
   --foreground: 222 84% 5%;
   --card: 0 0% 100%;
@@ -86,14 +194,14 @@
 
   --navy: 222 47% 11%;
   --navy-light: 217 33% 17%;
-  --super-dream: 263 70% 58%;
-  --dream: 221 83% 53%;
-  --standard: 142 72% 29%;
-  --regular: 32 95% 44%;
-  --expert: 0 72% 51%;
-  --advanced: 21 90% 48%;
-  --pro: 221 83% 53%;
-  --beginner: 142 72% 29%;
+  --super-dream: 263 70% 50%;
+  --dream: 221 83% 45%;
+  --standard: 142 72% 25%;
+  --regular: 32 95% 40%;
+  --expert: 0 72% 45%;
+  --advanced: 21 90% 42%;
+  --pro: 221 83% 45%;
+  --beginner: 142 72% 25%;
 
   --sidebar-background: 210 40% 98%;
   --sidebar-foreground: 215 25% 27%;
@@ -105,42 +213,58 @@
   --sidebar-ring: 221 83% 53%;
 }
 
-.dark {
-  --background: 222 47% 5%;
-  --foreground: 210 40% 98%;
-  --card: 222 47% 8%;
-  --card-foreground: 210 40% 98%;
-  --popover: 222 47% 8%;
-  --popover-foreground: 210 40% 98%;
-  --primary: 210 40% 98%;
-  --primary-foreground: 222 47% 11%;
-  --secondary: 217 33% 17%;
-  --secondary-foreground: 210 40% 98%;
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20% 65%;
-  --accent: 217 33% 17%;
-  --accent-foreground: 210 40% 98%;
-  --destructive: 0 63% 31%;
-  --destructive-foreground: 210 40% 98%;
-  --border: 217 33% 17%;
-  --input: 217 33% 17%;
-  --ring: 212 27% 84%;
-  --sidebar-background: 222 47% 8%;
-  --sidebar-foreground: 210 40% 98%;
-  --sidebar-primary: 221 83% 53%;
-  --sidebar-primary-foreground: 210 40% 98%;
-  --sidebar-accent: 217 33% 17%;
-  --sidebar-accent-foreground: 210 40% 98%;
-  --sidebar-border: 217 33% 17%;
-  --sidebar-ring: 221 83% 53%;
-}
-
 @layer base {
-  * { border-color: hsl(var(--border)); }
+  * {
+    border-color: hsl(var(--border));
+  }
+
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
     font-family: var(--font-body);
+
+    /* Elegant top radial glow to provide deep visual depth */
+    background-image: radial-gradient(ellipse 80% 80% at 50% -20%,
+        rgba(120, 119, 198, 0.08),
+        rgba(255, 255, 255, 0));
+    background-attachment: fixed;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-  h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  /* Premium slim scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--border));
+  }
+
+  /* Refined, high contrast text selection */
+  ::selection {
+    background-color: hsl(var(--primary) / 0.15);
+    color: hsl(var(--primary));
+  }
 }
